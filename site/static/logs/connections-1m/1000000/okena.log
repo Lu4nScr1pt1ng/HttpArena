@@ -1,6 +1,73 @@
-okena: listener on line 67 not opened: /certs-tls/server.crt is not there (missing=skip)
+okena: listener on line 68 not opened: /certs-tls/server.crt is not there (missing=skip)
 okena: listening on 0.0.0.0:8080 (http, 9 routes)
 okena: listening on 0.0.0.0:8081 (http, 4 routes)
 okena: listening on :8082 (http, 4 routes)
 okena: listening on :8443 (http, 6 routes)
+okena: worker 0: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 1: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 2: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 3: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 5: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 4: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 7: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 6: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 8: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 9: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 10: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 11: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 12: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 13: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 14: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 15: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 16: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 18: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 17: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 19: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 20: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 21: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 22: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 23: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 24: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 25: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 26: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 28: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 27: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 29: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 30: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 32: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 31: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 33: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 34: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 36: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 35: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 38: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 37: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 39: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 40: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 41: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 42: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 43: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 45: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 44: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 46: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 48: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 47: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 49: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 50: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 51: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 52: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 53: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 54: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 55: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 56: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 57: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 58: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 59: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 60: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 62: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 61: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
+okena: worker 63: io_uring unavailable (registering descriptors, errno 24) and io_engine is io_uring
 okena: started with 64 workers
+okena: worker 0 could not start, shutting down
+okena: shutting down: draining connections
+okena: all workers stopped
