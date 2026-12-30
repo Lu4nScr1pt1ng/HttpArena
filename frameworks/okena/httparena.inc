@@ -8,7 +8,6 @@
 ;                      with total = price * quantity * m, as {"items":[...],"count":N},
 ;                      written field by field for every request (compressed by
 ;                      okena's `compress` where the route has it)
-;   handler pipeline   /pipeline: ok, as text/plain
 ;   handler echo       POST /echo: the request's body, as it came (okena reads
 ;                      it, Content-Length or chunked, and decodes the chunks)
 ;   handler delay      /delay/{ms}: held ms milliseconds on okena's timers (the
@@ -24,7 +23,6 @@
 okena_handler 'baseline', ha_baseline
 okena_handler 'json', ha_json
 okena_handler 'echo', ha_echo
-okena_handler 'pipeline', ha_pipeline
 okena_handler 'delay', ha_delay
 okena_handler 'spec', ha_spec
 okena_handler 'grpc_sum', ha_grpc_sum
@@ -32,9 +30,8 @@ okena_handler 'ws_echo', ha_ws_echo
 okena_init ha_init
 okena_direct ha_baseline		; (they read the target and the body only:
 okena_direct ha_json			; from the parsed head to them over HTTP/1.1,
-okena_direct ha_pipeline		; and a GET over HTTP/2 answered in the
-okena_direct ha_echo			; connection's own frames: h2d.inc)
-okena_direct ha_grpc_sum
+okena_direct ha_echo			; and a GET over HTTP/2 answered in the
+okena_direct ha_grpc_sum		; connection's own frames: h2d.inc)
 
 HA_MAX		:= 256				; items kept
 HA_TAGS		:= 8				; tags an item, at most
@@ -887,15 +884,6 @@ ha_echo:
 @@:
 	mov	eax,200
 	lea	rsi,[ha_octet]
-	ret
-
-; `handler pipeline`: /pipeline, ok
-ha_pipeline:
-	mov	word [rdi],'ok'			; (in the out buffer: the head goes
-	mov	eax,200				; right before it, one send)
-	xor	esi,esi				; (text/plain: okena's own line)
-	xor	ecx,ecx
-	mov	edx,2
 	ret
 
 ; `handler delay`: /delay/{ms}, the path's last segment; held, then answered
